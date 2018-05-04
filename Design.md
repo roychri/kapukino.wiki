@@ -1,8 +1,8 @@
 Welcome to the kapukino wiki!
 
-Objective: create an app that can easily be installed in your k8s cluster, to monitor any/all of the big 3 cloud providers. 
+Objective: create an app that can easily be installed in your k8s cluster, to monitor any/all of the big 3 cloud providers. The app only posts cloud status updates, not absolute (aggregated) status.
 
-## Design
+## Overview
 
 We're envisaging the following architectural components: 
 
