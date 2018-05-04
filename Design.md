@@ -2,6 +2,11 @@ Welcome to the kapukino wiki!
 
 Objective: create an app that can easily be installed in your k8s cluster, to monitor any/all of the big 3 cloud providers. The app only posts cloud status updates, not absolute (aggregated) status.
 
+Concepts: 
+
+- be notified of when things are resolved so you know to turn back on the services that had to be turned off due to the incident. Example: with a network outage in GCP, had to disable a few features on the client site to reduce errors and timeouts. When the incident was resolved, those features were manually re-enabled.
+- do not want the same message to be posted on Slack again since likely will setup that channel to notify (SMS, email, etc) about new messages; do not want to get a notification for something already notified about else could end up spending time trying to figure out if its something new or not. 
+
 ## Overview
 
 We're envisaging the following architectural components: 
